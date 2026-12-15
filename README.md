@@ -1,7 +1,7 @@
 # Pharmacy Warehouse Management Application
 
 ## Course
-**Software Engineering**
+**Software Engineering, 5th Semester**
 
 ## Team
 - [Michail Marakis](https://github.com/Michail-Marakis)  
